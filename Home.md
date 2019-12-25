@@ -8,9 +8,11 @@
 - 업데이트 내용
 
 ## **오류 보고서**
-1. Error Message
-    - 원인
-    - 결과
+1. sequelize.sync();
+          ^
+TypeError: Cannot read property 'sync' of undefined
+    - sync가 undefined 속성이라서 읽을 수 없다고 한다.
+    - models/index.js 코드 마지막 줄에 module.exports = db; 를 쓰지 않아서 발생한 오류
 
 ## **DOMAIN(Domain 이름)**
 ### [기능 1](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/feature1)
