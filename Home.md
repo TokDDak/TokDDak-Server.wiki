@@ -23,13 +23,13 @@ TypeError: Cannot read property 'sync' of undefined
 ```
 ├───models  
 │   ├───index.js
-│   ├───Domain.js
+│   ├───City.js
 ├───routes
 │   ├───index.js
-│   ├───domains.js
-├───Domain
-│   ├───domainController.js
-│   ├───domainService.js
+│   ├───citys.js
+├───City
+│   ├───controller.js
+│   ├───service.js
 ├───module
 │   ├───
 │   ├───
