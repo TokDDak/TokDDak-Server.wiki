@@ -14,10 +14,12 @@ TypeError: Cannot read property 'sync' of undefined
     - sync가 undefined 속성이라서 읽을 수 없다고 한다.
     - models/index.js 코드 마지막 줄에 module.exports = db; 를 쓰지 않아서 발생한 오류
 
-## **DOMAIN(Domain 이름)**
-### [기능 1](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/feature1)
-### [기능 2](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/feature2)
-### [기능 3](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/feature3)
+## **City**
+### [전체 도시 정보 보기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityReadAll)
+### [나라별 도시 정보 보기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityRead)
+### [도시 추가하기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityCreate)
+### [도시 수정하기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityUpdate)
+### [도시 삭제하기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityDelete)
 
 ## **Structure**
 ```
