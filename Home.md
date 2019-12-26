@@ -23,13 +23,44 @@ TypeError: Cannot read property 'sync' of undefined
 
 ## **Structure**
 ```
-├───models  
-│   ├───index.js
-│   ├───City.js
+├───models
+│   ├───index.js 
+│   ├───activityModel.js
+│   ├───cityModel.js
+│   ├───foodModel.js
+│   ├───hotelModel.js
+│   ├───shoppingModel.js
+│   ├───snackModel.js
+│   ├───transportModel.js
+│   ├───tripActivityModel.js
+│   ├───tripFoodModel.js
+│   ├───tripHotelModel.js
+│   ├───tripModel.js
+│   ├───tripShoppingModel.js
+│   ├───tripSnackModel.js
+│   ├───tripTransportModel.js
 ├───routes
 │   ├───index.js
 │   ├───citys.js
+├───Activity
+│   ├───controller.js
+│   ├───service.js
 ├───City
+│   ├───controller.js
+│   ├───service.js
+├───Food
+│   ├───controller.js
+│   ├───service.js
+├───Hotel
+│   ├───controller.js
+│   ├───service.js
+├───Shopping
+│   ├───controller.js
+│   ├───service.js
+├───Snack
+│   ├───controller.js
+│   ├───service.js
+├───Transport
 │   ├───controller.js
 │   ├───service.js
 ├───module
