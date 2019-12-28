@@ -44,7 +44,7 @@
 ```
 {
     "status": 500,
-    "message": "CITY UPDATE 실패",
+    "message": "ACTIVITY UPDATE 실패",
     "success": false
 }
 ```
