@@ -14,9 +14,9 @@
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
-|name|varchar|activity 이름|
-|category|varchar|호텔종류|
-|subCategory|varchar|성급정보|
+|name|string|activity 이름|
+|category|string|호텔종류|
+|subCategory|string|성급정보|
 |cost|int|가격|
 ### Response - body
 ##### SUCCESS 
