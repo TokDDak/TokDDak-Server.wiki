@@ -2,7 +2,7 @@
 
 ***
 
-## [GET] ~/
+## [GET] ~/citys/:CityId/Hotel
 
 ***
 
