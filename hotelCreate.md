@@ -15,20 +15,31 @@
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
 |name|varchar|activity 이름|
-|category|varchar|&|
-|subCategory|varchar|&|
+|category|varchar|호텔종류|
+|subCategory|varchar|성급정보|
 |cost|int|가격|
 ### Response - body
 ##### SUCCESS 
 
 ```
-
+{
+    "status": 200,
+    "data": {
+        "id": 1,
+        "name": "juhiHotel",
+        "category": "hotel",
+        "subCategory": "5",
+        "cost": 66000,
+        "CityId": "1"
+    },
+    "success": true
+}
 ```
 ##### FAIL 1 : 필요한 값이 하나이상 없을때
 ```
 {
     "status": 400,
-    "message": "필요한 값이 없습니다, name",
+    "message": "필요한 값이 없습니다",
     "success": false
 }
 ```
