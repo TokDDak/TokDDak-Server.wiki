@@ -1,6 +1,6 @@
 - **City**
     - [전체 도시 정보 보기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityReadAll)
-    - [나라별 도시 정보 보기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityRead)
-    - [도시 추가하기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityCreate)
+    - [나라별 도시 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/cityReadCountry)
+    - [도시 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityCreate)
     - [도시 수정하기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityUpdate)
-    - [도시 삭제하기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityDelete)
+    - [도시 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityDelete)
