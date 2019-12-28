@@ -15,11 +15,10 @@ TypeError: Cannot read property 'sync' of undefined
     - models/index.js 코드 마지막 줄에 module.exports = db; 를 쓰지 않아서 발생한 오류
 
 ## **City**
-### [전체 도시 정보 보기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityReadAll)
-### [나라별 도시 정보 보기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityRead)
-### [도시 추가하기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityCreate)
-### [도시 수정하기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityUpdate)
-### [도시 삭제하기](https://github.com/kkoon9/SOPT_SERVER_ASSIGNMENT/wiki/cityDelete)
+### [나라별 도시 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/cityReadCountry)
+### [도시 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityCreate)
+### [도시 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityUpdate)
+### [도시 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityDelete)
 
 ## **Structure**
 ```
