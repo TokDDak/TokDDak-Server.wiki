@@ -14,12 +14,12 @@
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
-|name|varchar|activity 이름|
+|name|string|activity 이름|
 |cost|int|가격|
-|content|varchar|내용|
-|url_mrt|varchar|my-real-trip 예약 링크|
-|url_kl|varchar|KLOOK 예약 링크|
-|img|varchar|사진|
+|content|string|내용|
+|url_mrt|string|my-real-trip 예약 링크|
+|url_kl|string|KLOOK 예약 링크|
+|img|string|사진파일|
 
 ### Response - body
 ##### SUCCESS 
