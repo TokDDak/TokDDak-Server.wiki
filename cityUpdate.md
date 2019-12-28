@@ -22,21 +22,13 @@
 |recommend|boal|추천 여행지 해당여부|
 |img|url|도시 사진|
 
-### Response - body &&&&
+### Response - body 
 ##### SUCCESS
 
 ```
 {
     "status": 200,
-    "data": {
-        "id": 7,
-        "continent": "Asia",
-        "country": "Korea",
-        "name": "서울",
-        "popular": "1",
-        "recommend": "1",
-        "img": "https://sopt-toney.s3.ap-northeast-2.amazonaws.com/1577455662392.png"
-    },
+    "message": "CITY UPDATE 성공",
     "success": true
 }
 ```
@@ -45,7 +37,7 @@
 ```
 {
     "status": 400,
-    "message": "필요한 값이 없습니다",
+    "message": "필요한 값이 없습니다, id",
     "success": false
 }
 ```
@@ -53,7 +45,7 @@
 ```
 {
     "status": 500,
-    "message": "CITY 제작 실패",
+    "message": "CITY UPDATE 실패",
     "success": false
 }
 ```
