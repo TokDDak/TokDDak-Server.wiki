@@ -22,7 +22,7 @@
 ```
 {
     "status": 200,
-    "message": "ACTIVITY DELETE 성공",
+    "message": "HOTEL DELETE 성공",
     "success": true
 }
 
@@ -31,7 +31,7 @@
 ```
 {
     "status": 500,
-    "message": "ACTIVITY DELETE 실패",
+    "message": "HOTEL DELETE 실패",
     "success": false
 }
 ```
