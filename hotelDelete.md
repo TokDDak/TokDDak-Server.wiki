@@ -27,7 +27,15 @@
 }
 
 ```
-##### FAIL 서버 내부 오류
+##### FAIL 1: 존재하지 않을때, delete실행시 
+```
+{
+    "status": 204,
+    "message": "HOTEL가 없습니다",
+    "success": false
+}
+```
+##### FAIL 2: 서버 내부 오류
 ```
 {
     "status": 500,
