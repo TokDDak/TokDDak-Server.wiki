@@ -27,8 +27,8 @@
 - **Snack**
     - [도시별 간식 및 주류 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/snackRead)
     - [간식 및 주류 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/snackCreate)
-    - [간식및 주류 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/snackUpdate)
-    - [간식및 주류 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/snackDelete)
+    - [간식 및 주류 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/snackUpdate)
+    - [간식 및 주류 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/snackDelete)
 - **Transport**
     - [도시별 교통 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/transportRead)
     - [교통 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/transportCreate)
