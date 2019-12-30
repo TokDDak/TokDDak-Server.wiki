@@ -1,4 +1,4 @@
-# activityUpdate
+# 액티비티 수정하기
 
 ***
 
