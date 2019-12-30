@@ -37,7 +37,7 @@
     "success": true
 }
 ```
-##### FAIL 1 : country값으로 넣은 도시가 없을때 
+##### FAIL 1 : 데이터베이스에 도시 정보가 없을 때 
 ```
 {
     "status": 204,
@@ -45,24 +45,21 @@
     "success": false
 }
 ```
-##### FAIL 2 : country값으로 넣은 도시가 없을때 
+
+##### FAIL 2 : 파라미터 정보가 부족할 때 
 ```
-{
-    "status": 204,
-    "message": "도시가 없습니다",
-    "success": false
-}
-```
-##### FAIL 3 : country값을 안넣었을때  
 {
     "status": 400,
     "message": "필요한 값이 없습니다",
     "success": false
 }
 ```
-##### FAIL 4 : 서버 내부 오류
+
+##### FAIL 3 : 서버 내부 오류
+```
 {
     "status": 500,
     "message": "해당 국가 도시 조회 실패",
     "success": false
 }
+```
