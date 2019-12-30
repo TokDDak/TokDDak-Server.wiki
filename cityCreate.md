@@ -2,7 +2,7 @@
 
 ***
 
-## [POST] ~/
+## [POST] ~/citys
 
 ***
 
@@ -14,9 +14,9 @@
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
-|continent|varchar|대륙명|
-|country|varchar|나라명|
-|name|varchar|도시명|
+|continent|string|대륙명|
+|country|string|나라명|
+|name|string|도시명|
 |popular|boal|인기 여행지 해당여부|
 |recommend|boal|추천 여행지 해당여부|
 |img|url|도시 사진|
