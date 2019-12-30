@@ -2,7 +2,7 @@
 
 ***
 
-## [PUT] ~/citys/:CityId/hotel
+## [PUT] ~/citys/:CityId/Hotel
 
 ***
 
