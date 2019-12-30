@@ -2,7 +2,7 @@
 
 ***
 
-## [GET] ~/
+## [GET] ~/citys/:CityId/Activity
 
 ***
 
@@ -38,7 +38,7 @@
 ```
 {
     "status": 204,
-    "message": "존재하는 ACTIVITY가 없습니다",
+    "message": "ACTIVITY가 없습니다",
     "success": false
 }
 ```
@@ -46,7 +46,7 @@
 ```
 {
     "status": 500,
-    "message": "해당 국가 도시 조회 실패",
+    "message": "CityId에 해당하는 Activity 조회 실패",
     "success": false
 }
 ```
