@@ -1,4 +1,4 @@
-# activityCreate
+# 액티비티 추가하기
 
 ***
 
