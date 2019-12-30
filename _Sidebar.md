@@ -1,5 +1,4 @@
 - **City**
-    - [전체 도시 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/cityReadAll)
     - [나라별 도시 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/cityReadCountry)
     - [도시 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityCreate)
     - [도시 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityUpdate)
