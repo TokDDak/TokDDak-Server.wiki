@@ -1,4 +1,4 @@
-# shoppingDelete
+# 쇼핑 삭제하기
 
 ***
 
