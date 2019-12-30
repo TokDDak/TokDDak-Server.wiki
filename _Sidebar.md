@@ -4,7 +4,7 @@
     - [도시 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityCreate)
     - [도시 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityUpdate)
     - [도시 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityDelete)
-- **ACtivity**
+- **Activity**
     - [도시별 액티비티 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/activityRead)
     - [액티비티 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/activityCreate)
     - [액티비티 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/activityUpdate)
