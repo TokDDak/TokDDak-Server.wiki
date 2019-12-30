@@ -1,4 +1,4 @@
-# activityDelete
+# 액티비티 삭제하기
 
 ***
 
