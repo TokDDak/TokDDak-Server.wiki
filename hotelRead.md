@@ -36,7 +36,7 @@
 ```
 {
     "status": 204,
-    "message": "존재하는 HOTEL가 없습니다",
+    "message": "HOTEL가 없습니다",
     "success": false
 }
 ```
