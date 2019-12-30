@@ -1,8 +1,8 @@
-# cityDelete
+# activityDelete
 
 ***
 
-## [DELETE] ~/
+## [DELETE] ~/citys/CityId/Activity
 
 ***
 
@@ -27,11 +27,19 @@
 }
 
 ```
-##### FAIL 서버 내부 오류
+##### FAIL 1: 존재하지 않을때, delete실행시 
+```
+{
+    "status": 204,
+    "message": "Activity가 없습니다",
+    "success": false
+}
+```
+##### FAIL 2: 서버 내부 오류
 ```
 {
     "status": 500,
-    "message": "ACTIVITY DELETE 실패",
+    "message": "Activity DELETE 실패",
     "success": false
 }
 ```
