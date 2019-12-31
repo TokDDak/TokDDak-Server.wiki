@@ -14,6 +14,7 @@ TypeError: Cannot read property 'sync' of undefined
     - sync가 undefined 속성이라서 읽을 수 없다고 한다.
     - models/index.js 코드 마지막 줄에 module.exports = db; 를 쓰지 않아서 발생한 오류
 
+## [카테고리](https://github.com/TokDDak/TokDDak-Server/wiki/categoryCRUD)
 ## **City**
 ### [나라별 도시 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/cityReadCountry)
 ### [도시 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/cityCreate)
