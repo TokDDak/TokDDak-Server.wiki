@@ -8,7 +8,7 @@
 - 카테고리 CRUD 및 Model, Routes 구현 완료!
 ### 2020.01.01
 - module test하는 코드를 모아둔 test폴더 생성
-## **Structure**
+## [구조](https://github.com/TokDDak/TokDDak-Server/wiki/structure)
 ```
 ├───models
 │   ├───index.js 
