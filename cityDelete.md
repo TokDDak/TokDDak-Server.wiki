@@ -2,7 +2,7 @@
 
 ***
 
-## [DELETE] ~/
+## [DELETE] ~/citys
 
 ***
 
