@@ -2,7 +2,7 @@
 
 ***
 
-## [POST] ~/citys/:CityId/transport
+## [POST] ~/citys/:CityId/Transport
 
 ***
 
