@@ -2,7 +2,7 @@
 
 ***
 
-## [POST] ~/Citys/:CityId/Activity
+## [POST] ~/citys/:CityId/Activity
 
 ***
 
