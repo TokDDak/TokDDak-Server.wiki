@@ -2,6 +2,7 @@
   - **여행 예산 짜기**
     - [산정된 예산 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripRead)
         - 안드 : make_예산 산정 완료 view에서 사용
+    - [산정된 예산 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripReadiOS)
         - iOS : make_예산 산정 완료 view에서 사용
     - [여행 시작하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippingUpdate)
         - 안드 : 여행계획 상세(여행전)
