@@ -75,6 +75,10 @@
 │   ├───middleware.js
 │   ├───jwt.js
 │   ├───encryption.js
+├───test
+│   ├───medianTest.js
+│   ├───randomTest.js
+├─────────────────────
 ```
 - - -
 ## Model
