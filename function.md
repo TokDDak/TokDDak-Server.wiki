@@ -18,5 +18,7 @@
 ## **HOME**
 
 ## **My Page**
-
+### [여행 후보 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/preTripRead)
+### [지난 여행 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/trippedRead)
+### [여행 중인 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripListRead)
 
