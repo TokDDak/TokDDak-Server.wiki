@@ -22,6 +22,9 @@
     - [지출내역 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineUpdate)
     - [지출내역 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineDelete)
 
+ - **Activity**
+    - [도시별 액티비티 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/activityRead)
+
   - **HOME**
 
   - **My Page**
