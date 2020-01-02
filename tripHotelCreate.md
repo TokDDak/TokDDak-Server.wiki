@@ -9,11 +9,14 @@
 | 메소드 | 파라미터 | 설명 |
 |:-------|:----------|:-----|
 |Content-Type|application/json| |
+### Paramters
+| 이름 | type | 설명 |
+|:-------|:-------|:-----------------|
+|TripId|INTEGER|Trip table의 PK & TripHotel table의 FK|
 
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
-|id|INTEGER|Trip table의 PK|
 |array|list|숙소의 카테고리와 비용을 가지는 객체들의 배열|
 ```
 (예시)
