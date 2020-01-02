@@ -1,6 +1,7 @@
 ## [**기능**](https://github.com/TokDDak/TokDDak-Server/wiki/function)
   - **여행 예산 짜기**
     - [여행예산 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripRead)
+    - [여행예산 보기 - iOS](https://github.com/TokDDak/TokDDak-Server/wiki/tripReadiOS)
     - [여행 시작하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippingUpdate)
     - [여행 종료하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippedUpdate)
     - [여행 예산 작성하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripCreate)
@@ -10,6 +11,7 @@
     - [여행 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripDelete)
     - [식사 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianFoodRead)
     - [숙박 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianHotelRead)
+    - [숙박 평균값 조회하기 - iOS](https://github.com/TokDDak/TokDDak-Server/wiki/medianHotelReadiOS)
 
   - **일정**
     - [여행별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleRead)
