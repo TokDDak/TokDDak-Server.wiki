@@ -1,16 +1,34 @@
 ## [**기능**](https://github.com/TokDDak/TokDDak-Server/wiki/function)
   - **여행 예산 짜기**
-    - [여행예산 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripRead)
+    - [산정된 예산 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripRead)
+        - 안드 : make_예산 산정 완료 view에서 사용
+        - iOS : make_예산 산정 완료 view에서 사용
     - [여행 시작하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippingUpdate)
+        - 안드 : 여행계획 상세(여행전)
+        - iOS : 여행계획 상세(여행전)
     - [여행 종료하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippedUpdate)
+        - 안드 : 홈 여행중
+        - iOS : 홈 여행중
     - [여행 예산 작성하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripCreate)
+        - 안드 : make_예산 산정 완료 view에서 사용
+        - iOS : make_예산 산정 완료 view에서 사용
     - [숙박 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripHotelCreate)
+        - 안드 : make_예산 산정 완료 view에서 사용
+        - iOS : make_예산 산정 완료 view에서 사용
     - [식사 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripFoodCreate)
+        - 안드 : make_예산 산정 완료 view에서 사용
+        - iOS : make_예산 산정 완료 view에서 사용
     - [간식 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripSnackCreate)
+        - 안드 : make_예산 산정 완료 view에서 사용
+        - iOS : make_예산 산정 완료 view에서 사용
     - [여행 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripDelete)
     - [식사 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianFoodRead)
+        - 안드 : make_식사 view에서 사용
+        - iOS : make_식사 view에서 사용
     - [숙박 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianHotelRead)
+        - 안드 : make_숙박 view에서 사용
     - [숙박 평균값 조회하기 - iOS](https://github.com/TokDDak/TokDDak-Server/wiki/medianHotelReadiOS)
+        - iOS : make_숙박 view 팝업에서 사용
   - **일정**
     - [여행별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleRead)
     - [일정 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleCreate)
@@ -18,13 +36,18 @@
 
   - **지출입력**
     - [지출내역 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineRead)
+        - 안드 : 여행상세_지출내역 view에서 사용
+        - iOS : 여행상세_지출내역 view에서 사용
     - [지출내역 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineCreate)
+        - 안드 : 지출입력 view에서 사용
+        - iOS : 지출입력 view에서 사용
     - [지출내역 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineUpdate)
     - [지출내역 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineDelete)
 
  - **액티비티 정보보기**
     - [도시별 액티비티 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/activityRead)
-
+        - 안드 :make_엑티비티
+        - iOS :make_엑티비티
   - **HOME**
 
   - **My Page**
