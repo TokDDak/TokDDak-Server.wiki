@@ -20,7 +20,8 @@
 
 ```
 (예시)
-"array": [
+{
+    "array": [
     {
         "grade" : "고급음식점(STRING)",
         "cost" : 고급음식점의 평균가격(INTEGER),
@@ -32,6 +33,7 @@
         "count" : 간편식 먹은 횟수(INTEGER)
     },
 ]
+}
 ```
 
 ##### SUCCESS
