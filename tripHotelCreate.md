@@ -18,9 +18,17 @@
 ```
 (예시)
 "array": [
-{"최고급 호텔" : 3000},
-{"일반 호텔" : 2000},
-{"최고급 호텔": 1000}
+    {
+        "grade" : "최고급호텔(STRING)",
+        "cost" : 최고급호텔의 평균가격(INTEGER),
+        "count" : 최고급호텔 숙박일수(INTEGER)
+    },
+    {
+        "grade" : "저가호텔(STRING)",
+        "cost" : "저가호텔의 평균가격(INTEGER)",
+        "count" : 저가호텔 숙박일수(INTEGER)
+    },
+]
 ```
 ### Response - body
 ##### SUCCESS
