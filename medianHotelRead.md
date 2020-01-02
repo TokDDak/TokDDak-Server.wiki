@@ -100,4 +100,20 @@
     "success": true
 }
 ```
-##### FAIL 
+##### FAIL 1 : CityId에 해당하는 정보기 없을 경우
+```
+{
+    "status": 204,
+    "message": "평균값에 대한 정보가 없습니다",
+    "success": false
+}
+```
+
+##### FAIL 2 : 내부 서버 오류
+```
+{
+    "status": 500,
+    "message": "평균값 조회에 실패했습니다.",
+    "success": false
+}
+```
