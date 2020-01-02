@@ -29,6 +29,11 @@
     - [지난 여행 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/trippedRead)
     - [여행 중인 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripListRead)
 
+  - **액티비티 정보**
+    - [도시별 액티비티 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/activityRead)
+
+
+ 
 ## [**CRUD**](https://github.com/TokDDak/TokDDak-Server/wiki/categoryCRUD)
   - **City**
     - [나라별 도시 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/cityReadCountry)
