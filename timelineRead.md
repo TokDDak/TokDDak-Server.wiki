@@ -2,7 +2,7 @@
 
 ***
 
-## [GET] ~/timeline
+## [GET] ~/timeline/:TripId
 
 ***
 
