@@ -16,15 +16,20 @@
 │   ├───tripSnackModel.js
 │   ├───tripTransportModel.js
 │   ├───medianModel.js
+│   ├───planModel.js
+│   ├───scheduleModel.js
+│   ├───userModel.js
 ├───routes
 │   ├───index.js
 │   ├───citys.js
+│   ├───exchange.js
+│   ├───median.js
+│   ├───schedules.js
 │   ├───trips.js
 │   ├───tripFood.js
 │   ├───tripHotel.js
 │   ├───tripSnack.js
 │   ├───users.js
-│   ├───median.js
 ├───Activity
 │   ├───controller.js
 │   ├───service.js
