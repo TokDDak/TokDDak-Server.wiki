@@ -14,6 +14,10 @@
     - [여행의 일차별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleReadByDay)
 
   - **TimeLine**
+    - [지출내역 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineRead)
+    - [지출내역 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineCreate)
+    - [지출내역 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineUpdate)
+    - [지출내역 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineDelete)
 
   - **HOME**
 
