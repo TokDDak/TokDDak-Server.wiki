@@ -10,8 +10,14 @@
 | 메소드 | 파라미터 | 설명 |
 |:-------|:----------|:-----|
 |Content-Type|application/json| |
+
+
+### Request-Header
+| 변수명 | 타입 | 설명 |
+|:-------|:----------|:-----|
 |CityId|INTGER|city PK (Paris : 1)|
 |subCategory|INTEGER|2 : 저가호텔, 3 : 일반호텔, 4 : 고급호텔, 5 : 최고급호텔|
+
 ### Response - body
 | 변수명 | 타입 | 설명 |
 |:-------|:----------|:-----|
