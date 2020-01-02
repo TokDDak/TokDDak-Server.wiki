@@ -22,9 +22,6 @@
     - [간식 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripSnackCreate)
         - 안드 : make_예산 산정 완료 view에서 사용
         - iOS : make_예산 산정 완료 view에서 사용
-    - [간식 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripSnackCreate)
-        - 안드 : make_예산 산정 완료 view에서 사용
-        - iOS : make_예산 산정 완료 view에서 사용
     - [여행 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripDelete)
     - [식사 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianFoodRead)
         - 안드 : make_식사 view에서 사용
