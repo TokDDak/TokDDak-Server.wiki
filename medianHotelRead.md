@@ -1,4 +1,4 @@
-# medianHotelread
+# 숙박 평균값 조회하기
 
 ***
 
