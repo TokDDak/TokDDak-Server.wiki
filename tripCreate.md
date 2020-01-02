@@ -19,8 +19,8 @@
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
 |title|string|여행 명|
-|start|DATE|여행 시작일|
-|end|DATE|여행 종료일|
+|start|STRING|여행 시작일|
+|end|STRING|여행 종료일|
 |activityBudget|INTEGER|액티비티에 사용할 총액|
 |hotelBudget|INTEGER|호텔에 사용할 총액|
 |foodBudget|INTEGER|식사에 사용할 총액|
