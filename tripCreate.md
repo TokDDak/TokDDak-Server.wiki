@@ -10,8 +10,11 @@
 | 메소드 | 파라미터 | 설명 |
 |:-------|:----------|:-----|
 |Content-Type|application/json| |
-|parameters|CityId/INTEGER|도시 Id|
 
+### Parameters
+| 이름 | type | 설명 |
+|:-------|:-------|:-----------------|
+|CityId|Integer|City Table PK & Trip Table에 CityId 필드값|
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
