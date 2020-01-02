@@ -14,7 +14,7 @@
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
-|id|string|activity id|
+|id|int|activity id|
 |cost|int|가격|
 |content|string|내용|
 |url_mrt|string|my-real-trip 예약 링크|
