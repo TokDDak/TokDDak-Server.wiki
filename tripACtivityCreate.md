@@ -23,16 +23,22 @@
 ```
 (예시)
 "array": [
-{"name" : "액티비티 이름",},
-{"일반 호텔" : 2000},
-{"최고급 호텔": 1000}
+    {
+        "name" : "액티비티1 이름(STRING)",
+        "cost" : "액티비티1 금액(INTEGER)",
+    },
+    {
+        "name" : "액티비티2 이름(STRING)",
+        "cost" : "액티비티2 금액(INTEGER)",
+    },
+]
 ```
 ### Response - body
 ##### SUCCESS
 ```
 {
     "status": 200,
-    "message": "여행 중 묵을 숙소들을 저장했습니다.",
+    "message": "여행 중 즐길 액티비티들을 저장했습니다.",
     "success": true
 }
 ```
