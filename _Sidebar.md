@@ -5,6 +5,7 @@
     - [여행 시작하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippingUpdate)
     - [여행 종료하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippedUpdate)
     - [여행 예산 작성하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripCreate)
+    - [액티비티 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripACtivityCreate)
     - [숙박 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripHotelCreate)
     - [식사 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripFoodCreate)
     - [간식 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripSnackCreate)
