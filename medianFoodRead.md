@@ -1,4 +1,4 @@
-# 식사 평균값 확인하기
+# 식사 평균값 조회하기
 ***
 - Median Table에 있는 식사 정보를 보내준다.
 ## [GET] ~/median/:CityId/food
