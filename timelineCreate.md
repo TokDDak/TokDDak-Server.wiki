@@ -2,7 +2,7 @@
 
 ***
 
-## [POST] ~/timeline
+## [POST] ~/timeline/:TripId
 
 ***
 
