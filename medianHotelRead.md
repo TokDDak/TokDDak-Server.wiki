@@ -5,7 +5,10 @@
 ## [GET] ~/median/:CityId/hotel
 
 ***
-
+### Parameters
+| 이름 | type | 설명 |
+|:-------|:-------|:-----------------|
+|CityId|INTEGER|City table의 PK & Median table의 FK|
 ### Request-Header
 | 메소드 | 파라미터 | 설명 |
 |:-------|:----------|:-----|
