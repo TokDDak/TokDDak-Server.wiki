@@ -10,11 +10,30 @@
 |:-------|:----------|:-----|
 |Content-Type|application/json| |
 
+### Parameters
+| 이름 | type | 설명 |
+|:-------|:-------|:-----------------|
+|TripId|INTEGER|Trip table의 PK & TripSnack table의 FK|
+
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
 |array|list|간식 및 주류의 카테고리와 비용을 가지는 객체들의 배열|
-
+```
+(예시)
+"array": [
+    {
+        "grade" : "카페(STRING)",
+        "cost" : 카페의 평균가격(INTEGER),
+        "count" : 카페 가는 횟수(INTEGER)
+    },
+    {
+        "grade" : "디저트(STRING)",
+        "cost" : "디저트의 평균가격(INTEGER)",
+        "count" : 디저트 먹은 횟수(INTEGER)
+    },
+]
+```
 ### Response - body
 ##### SUCCESS
 ```
@@ -37,7 +56,7 @@
 ```
 {
     "status": 204,
-    "message": "여행에 대한 정보가 없습니다",
+    "message": "간식에 대한 정보가 없습니다",
     "success": false
 }
 ```
