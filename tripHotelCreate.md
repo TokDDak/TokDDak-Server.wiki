@@ -24,14 +24,14 @@
 "array": [
     {
         "grade" : "최고급호텔(STRING)",
-        "cost" : 최고급호텔의 평균가격(INTEGER),
-        "count" : 최고급호텔 숙박일수(INTEGER)
+        "cost" : 31,
+        "count" : 2
     },
     {
         "grade" : "저가호텔(STRING)",
-        "cost" : "저가호텔의 평균가격(INTEGER)",
-        "count" : 저가호텔 숙박일수(INTEGER)
-    },
+        "cost" : 31,
+        "count" : 1
+    }
 ]
 }
 ```
