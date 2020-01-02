@@ -35,26 +35,6 @@
 {
     "status": 200,
     "message": "여행 예산 짜기 성공",
-    "data": {
-        "start": "2020.02.02",
-        "end": "2020.02.29",
-        "useCost": 0,
-        "status": 1,
-        "id": 1,
-        "title": "호니의 프랑스 여행",
-        "city": "paris",
-        "country": "france",
-        "activityBudget": 230000,
-        "hotelBudget": 530000,
-        "foodBudget": 13000,
-        "shoppingBudget": 220000,
-        "snackBudget": 20000,
-        "transportBudget": 50000,
-        "totalDay": 21,
-        "UserId": 1,
-        "updatedAt": "2020-01-02T09:01:36.900Z",
-        "createdAt": "2020-01-02T09:01:36.900Z"
-    },
     "success": true
 }
 ```
