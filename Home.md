@@ -49,6 +49,13 @@
     - [도시별 액티비티 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/activityRead)
         - 안드 :make_엑티비티
         - iOS :make_엑티비티
+
+ - **쇼핑 이미지 정보 가져오기**
+    - [쇼핑 이미지 정보 가져오기](https://github.com/TokDDak/TokDDak-Server/wiki/shoppingImg)
+
+  - **교통 이미지 정보 가져오기**
+    - [교통 이미지 정보 가져오기](https://github.com/TokDDak/TokDDak-Server/wiki/transportImg)
+
   - **HOME**
 
   - **My Page**
