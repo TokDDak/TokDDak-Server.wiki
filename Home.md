@@ -1,7 +1,5 @@
-## BASE URL
-- http://13.125.42.117:3000
 ## [**기능**](https://github.com/TokDDak/TokDDak-Server/wiki/function)
-  - **Trip**
+  - **여행 예산 짜기**
     - [여행예산 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripRead)
     - [여행 시작하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippingUpdate)
     - [여행 종료하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippedUpdate)
@@ -13,12 +11,12 @@
     - [식사 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianFoodRead)
     - [숙박 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianHotelRead)
 
-  - **Schedule**
+  - **일정**
     - [여행별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleRead)
     - [일정 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleCreate)
     - [여행의 일차별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleReadByDay)
 
-  - **TimeLine**
+  - **지출입력**
     - [지출내역 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineRead)
     - [지출내역 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineCreate)
     - [지출내역 수정하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineUpdate)
@@ -30,8 +28,6 @@
     - [여행 후보 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/preTripRead)
     - [지난 여행 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/trippedRead)
     - [여행 중인 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripListRead)
-
-## [**구조**](https://github.com/TokDDak/TokDDak-Server/wiki/structure)
 
 ## [**CRUD**](https://github.com/TokDDak/TokDDak-Server/wiki/categoryCRUD)
   - **City**
