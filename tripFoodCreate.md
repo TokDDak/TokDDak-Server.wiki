@@ -9,14 +9,30 @@
 | 메소드 | 파라미터 | 설명 |
 |:-------|:----------|:-----|
 |Content-Type|application/json| |
-
+### Paramters
+| 이름 | type | 설명 |
+|:-------|:-------|:-----------------|
+|TripId|INTEGER|Trip table의 PK & TripHotel table의 FK|
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
-|id|INTEGER|Trip table의 PK|
 |array|list|식사의 카테고리와 비용을 가지는 객체들의 배열|
 
-### Response - body
+### Response -```
+(예시)
+"array": [
+    {
+        "grade" : "고급음식점(STRING)",
+        "cost" : 고급음식점의 평균가격(INTEGER),
+        "count" : 고급음식점 방문횟수(INTEGER)
+    },
+    {
+        "grade" : "간편식(STRING)",
+        "cost" : "간편식의 평균가격(INTEGER)",
+        "count" : 간편식 먹은 횟수(INTEGER)
+    },
+]
+``` body
 ##### SUCCESS
 ```
 {
