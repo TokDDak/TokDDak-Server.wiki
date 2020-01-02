@@ -1,0 +1,55 @@
+# 여행 시작하기
+***
+- - trip의 status field 값을 2(시작)로 변경한다.
+## [PUT] ~/trips/ing
+
+***
+
+### Request-Header
+| 메소드 | 파라미터 | 설명 |
+|:-------|:----------|:-----|
+|Content-Type|application/json| |
+
+### Request-Body
+| 이름 | type | 설명 |
+|:-------|:-------|:-----------------|
+|id|INTEGER|Trip table의 PK|
+
+### Response - body
+##### SUCCESS
+```
+{
+    "status": 200,
+    "message": "여행이 시작되었습니다",
+    "success": true
+}
+```
+##### FAIL 1 : 파라미터 값이 들어오지 않았을 경우
+```
+{
+    "json": {
+        "status": 404,
+        "message": "필요한 값이 없습니다",
+        "success": false
+    }
+}
+```
+
+##### FAIL 2 : TripId에 해당하는 여행이 없을 경우
+```
+{
+    "status": 204,
+    "message": "여행에 대한 정보가 없습니다",
+    "success": false
+}
+```
+
+##### FAIL 3 : 내부 서버 오류
+```
+{
+    "status": 500,
+    "message": "여행 시작이 실패했습니다",
+    "success": false
+}
+```
+
