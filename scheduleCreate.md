@@ -1,7 +1,7 @@
 # 일정 추가하기
 ***
 
-## [POST] ~/schedules/:TripId
+## [POST] ~/schedules
 
 ***
 
