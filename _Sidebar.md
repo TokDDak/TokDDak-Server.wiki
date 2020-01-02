@@ -8,6 +8,7 @@
     - [식사 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripFoodCreate)
     - [간식 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripSnackCreate)
     - [여행 삭제하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripDelete)
+    - [식사 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianFoodRead)
   - **Schedule**
     - [여행별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleRead)
     - [일정 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleCreate)
