@@ -38,5 +38,5 @@
   - **Schedule**
     - [여행별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/transportRead)
     - [여행의 일차별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/transportCreate)
-    - [일정 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/%EC%9D%BC%EC%A0%95-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
+    - [일정 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleCreate)
 
