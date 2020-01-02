@@ -12,7 +12,7 @@
 |Content-Type|application/json| |
 
 
-### Request-Header
+### Parameters
 | 변수명 | 타입 | 설명 |
 |:-------|:----------|:-----|
 |CityId|INTGER|city PK (Paris : 1)|
