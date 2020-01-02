@@ -2,7 +2,7 @@
 
 ***
 
-## [POST] ~/median/:CityId/hotel
+## [GET] ~/median/:CityId/hotel
 
 ***
 
