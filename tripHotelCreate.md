@@ -20,6 +20,7 @@
 |array|list|숙소의 카테고리와 비용을 가지는 객체들의 배열|
 ```
 (예시)
+{
 "array": [
     {
         "grade" : "최고급호텔(STRING)",
@@ -32,6 +33,7 @@
         "count" : 저가호텔 숙박일수(INTEGER)
     },
 ]
+}
 ```
 ### Response - body
 ##### SUCCESS
