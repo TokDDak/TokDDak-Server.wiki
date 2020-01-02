@@ -10,7 +10,7 @@
 | 메소드 | 파라미터 | 설명 |
 |:-------|:----------|:-----|
 |Content-Type|application/json| |
-|parameters|CityId|도시 Id|
+|parameters|CityId/INTEGER|도시 Id|
 
 ### Request-Body
 | 이름 | type | 설명 |
