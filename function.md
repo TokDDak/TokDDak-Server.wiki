@@ -2,9 +2,10 @@
 ### [여행예산 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripRead)
 ### [여행 시작하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippingUpdate)
 ### [여행 종료하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippedUpdate)
-### [숙박 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripHotelUpdate)
-### [식사 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripFoodUpdate)
-### [간식 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/Wiki/tripSnackUpdate)
+### [여행 예산 작성하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippingCrate)
+### [숙박 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripHotelCreate)
+### [식사 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripFoodCreate)
+### [간식 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/Wiki/tripSnackCreate)
 
 ## **Schedule**
 ### [여행별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleRead)
