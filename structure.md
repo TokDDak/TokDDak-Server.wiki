@@ -37,6 +37,9 @@
 ├───Hotel
 │   ├───controller.js
 │   ├───service.js
+├───Schedule
+│   ├───controller.js
+│   ├───service.js
 ├───Shopping
 │   ├───controller.js
 │   ├───service.js
