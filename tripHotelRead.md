@@ -52,6 +52,7 @@
     "message": "정보가 없습니다.",
     "success": false
 }
+```
 
 ##### FAIL 2 : 내부 서버 오류
 ```
