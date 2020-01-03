@@ -1,3 +1,5 @@
+## BASE URL
+**http://13.125.42.117:3000**
 ## [**기능**](https://github.com/TokDDak/TokDDak-Server/wiki/function)
   - **여행 예산 짜기**
     - [산정된 예산 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripRead)
