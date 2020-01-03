@@ -14,7 +14,7 @@
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
-```
+
 ### Response - body
 ##### SUCCESS 
 
