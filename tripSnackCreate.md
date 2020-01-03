@@ -21,6 +21,7 @@
 |array|list|간식 및 주류의 카테고리와 비용을 가지는 객체들의 배열|
 ```
 (예시)
+{
 "array": [
     {
         "grade" : "카페(STRING)",
@@ -33,6 +34,7 @@
         "count" : 디저트 먹은 횟수(INTEGER)
     },
 ]
+}
 ```
 ### Response - body
 ##### SUCCESS
