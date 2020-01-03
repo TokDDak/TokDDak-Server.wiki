@@ -49,6 +49,10 @@
 {
     "status": 200,
     "message": "여행 예산 짜기 성공",
+    "data": {
+        "totalDay": 10,
+        "tripId": 21
+    },
     "success": true
 }
 ```
