@@ -27,7 +27,21 @@
 |shoppingBudget|INTEGER|쇼핑에 사용할 총액|
 |snackBudget|INTEGER|간식 및 주류에 사용할 총액|
 |transportBudget|INTEGER|교통비에 사용할 총액|
-
+```
+(예시)
+{
+    "title" : "권이의 일반 여행",
+    "start" : "2020-10-10",
+    "end" : "2020-10-20",
+    "activityBudget" : 10000,
+    "hotelBudget" : 10000,
+    "foodBudget" : 10000,
+    "shoppingBudget" : 1000,
+    "snackBudget" : 100000,
+    "transportBudget" : 10000,
+    "UserId" : 1
+}
+```
 ### Response - body
 ##### SUCCESS 
 
