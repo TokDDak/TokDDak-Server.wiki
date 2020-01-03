@@ -15,9 +15,30 @@
 |:-------|:-------|:-----------------|
 |day|INTEGER|여행의 n일차|
 |cost|INTEGER|사용한 금액|
-|category|STRING(20)|해당 카테고리 (숙소, 식당, 쇼핑..)|
+|category|STRING(20)|해당 카테고리 (숙소, 식사, 쇼핑..)|
 |content|STRING(100)|카테고리 세부 내용 (고급호텔, 간편식..)|
 |TripId|INTEGER|여행 id 값 (FK)|
+
+```
+(예시)
+{
+"array": [
+    {
+        "day" : 1 , // 여행의 n일차
+        "cost" : 31, // 고급호텔의 평균가격
+        "category" : "숙소" // 해당 카테고리 : 숙소, 식사, 쇼핑 ..
+        "content" : "고급호텔"
+    },
+    {
+        "day" : 2 , // 여행의 n일차
+        "cost" : 33, // 간편식의 평균가격
+        "category" : "식사" // 해당 카테고리 : 숙소, 식사, 쇼핑 ..
+        "content" : "간편식"
+    },
+],
+"TripId" : 1
+}
+```
 
 ### Response - body
 ##### SUCCESS
@@ -25,27 +46,16 @@
 {
     "status": 200,
     "message": "일정 제작 성공",
-    "data": {
-        "id": 10,
-        "day": 1,
-        "cost": 10000,
-        "category": "식당",
-        "content": "고급음식점",
-        "TripId": 1,
-        "updatedAt": "2020-01-02T03:59:13.339Z",
-        "createdAt": "2020-01-02T03:59:13.339Z"
-    },
     "success": true
 }
 ```
 ##### FAIL 1 : 일정 제작 실패시
 ```
 {
-    "json": {
         "status": 500,
         "message": "일정 제작 실패",
         "success": false
-    }
+
 }
 ```
 
