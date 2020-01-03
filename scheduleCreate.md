@@ -29,8 +29,8 @@
         "id": 10,
         "day": 1,
         "cost": 10000,
-        "category": "고급음식점",
-        "content": "소고기",
+        "category": "식당",
+        "content": "고급음식점",
         "TripId": 1,
         "updatedAt": "2020-01-02T03:59:13.339Z",
         "createdAt": "2020-01-02T03:59:13.339Z"
