@@ -22,99 +22,27 @@
     "message": "여행 중 묵을 숙박들을 조회했습니다.",
     "data": [
         {
-            "id": 1,
-            "grade": "최고급호텔(STRING)",
-            "cost": 31,
-            "count": 2,
-            "TripId": 1
-        },
-        {
-            "id": 2,
-            "grade": "저가호텔(STRING)",
-            "cost": 31,
-            "count": 1,
-            "TripId": 1
-        },
-        {
-            "id": 3,
-            "grade": "최고급호텔",
-            "cost": 418102,
-            "count": 1,
-            "TripId": 1
-        },
-        {
-            "id": 4,
             "grade": "고급호텔",
-            "cost": 190999,
-            "count": 2,
-            "TripId": 1
+            "count": "2",
+            "cost": 190999
         },
         {
-            "id": 5,
-            "grade": "최고급호텔",
-            "cost": 418102,
-            "count": 2,
-            "TripId": 1
-        },
-        {
-            "id": 6,
-            "grade": "최고급호텔",
-            "cost": 418102,
-            "count": 2,
-            "TripId": 1
-        },
-        {
-            "id": 7,
-            "grade": "최고급호텔",
-            "cost": 418102,
-            "count": 2,
-            "TripId": 1
-        },
-        {
-            "id": 8,
             "grade": "일반호텔",
-            "cost": 114134,
-            "count": 1,
-            "TripId": 1
+            "count": "2",
+            "cost": 114134
         },
         {
-            "id": 9,
-            "grade": "일반호텔",
-            "cost": 114134,
-            "count": 1,
-            "TripId": 1
-        },
-        {
-            "id": 10,
             "grade": "저가호텔",
-            "cost": 82689,
-            "count": 1,
-            "TripId": 1
+            "count": "3",
+            "cost": 82689
         },
         {
-            "id": 11,
-            "grade": "저가호텔",
-            "cost": 82689,
-            "count": 1,
-            "TripId": 1
-        },
-        {
-            "id": 12,
-            "grade": "저가호텔",
-            "cost": 82689,
-            "count": 1,
-            "TripId": 1
-        },
-        {
-            "id": 13,
             "grade": "최고급호텔",
-            "cost": 418102,
-            "count": 1,
-            "TripId": 1
+            "count": "8",
+            "cost": 418102
         }
     ],
     "success": true
-}
 
 ```
 ##### FAIL 1 : TripId에 해당하는 호텔이 없을 경우
