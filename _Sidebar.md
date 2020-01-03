@@ -31,6 +31,8 @@
     - [여행별 숙박 버튼 누르기](https://github.com/TokDDak/TokDDak-Server/wiki/tripHotelUpdate)
     - [여행별 간식 및 주류 버튼 누르기](https://github.com/TokDDak/TokDDak-Server/wiki/tripSnackUpdate)
 
+    - [여행별 여행 총 일수 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripTotalDayRead)
+
   - **지출입력**
     - [지출내역 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineRead)
     - [지출내역 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineCreate)
