@@ -2,7 +2,7 @@
 
 ***
 
-## [POST] ~/timeline/:TripId
+## [POST] ~/timeline/
 
 ***
 
@@ -18,6 +18,7 @@
 |cost|int|가격|
 |category|int|카테고리(식사, 호텔, ..)|
 |content|string|지출 내용|
+|TripId|Integer|timeLine의 FK|
 
 ### Response - body
 ##### SUCCESS 
