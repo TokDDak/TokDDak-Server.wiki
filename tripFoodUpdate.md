@@ -14,13 +14,13 @@
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
 |TripId|INTEGER|TripFood의 FK|
-|grade|STRING|호텔 등급 최고급호텔 ~ 저가호텔|
+|grade|STRING|음식 등급 간편식 ~ 고급음식점|
 
 ```
 (예시)
 {
 	"TripId" : 1,
-	"grade" : "저가호텔"
+	"grade" : "일반음식점"
 	
 }
 ```
@@ -29,7 +29,7 @@
 ```
 {
     "status": 200,
-    "message": "여행 중 묵을 숙박들을 변경했습니다.",
+    "message": "여행 중 먹을 식사들을 변경했습니다.",
     "success": true
 }
 
