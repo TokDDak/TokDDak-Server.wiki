@@ -22,32 +22,14 @@
     "message": "여행 중 먹을 식사들을 조회했습니다.",
     "data": [
         {
-            "id": 1,
             "grade": "고급음식점",
-            "cost": 20,
-            "count": 2,
-            "TripId": 1
+            "count": "4",
+            "cost": 20
         },
         {
-            "id": 2,
             "grade": "일반음식점",
-            "cost": 30,
-            "count": 3,
-            "TripId": 1
-        },
-        {
-            "id": 3,
-            "grade": "고급음식점",
-            "cost": 20,
-            "count": 2,
-            "TripId": 1
-        },
-        {
-            "id": 4,
-            "grade": "일반음식점",
-            "cost": 30,
-            "count": 3,
-            "TripId": 1
+            "count": "6",
+            "cost": 30
         }
     ],
     "success": true
