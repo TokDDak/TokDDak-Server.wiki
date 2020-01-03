@@ -7,6 +7,8 @@
         - 안드 : make_예산 산정 완료 view에서 사용
     - [산정된 예산 정보 보기 - iOS](https://github.com/TokDDak/TokDDak-Server/wiki/tripReadiOS)
         - iOS : make_예산 산정 완료 view에서 사용
+    - [Trip Id 건내주기](https://github.com/TokDDak/TokDDak-Server/wiki/tripMaxId)
+        - 안드 : HOME 화면에서 Let's go 누를 때
     - [여행 시작하기](https://github.com/TokDDak/TokDDak-Server/wiki/trippingUpdate)
         - 안드 : 여행계획 상세(여행전)
         - iOS : 여행계획 상세(여행전)
