@@ -2,7 +2,7 @@
 
 ***
 
-## [GET] ~/citys
+## [GET] ~/citys/country
 
 ***
 
