@@ -1,4 +1,5 @@
-## BASE URL
+## BASE URL  
+- 메인 서버 : **http://tokddak.ap-northeast-2.elasticbeanstalk.com/**
 - 예비용 : **http://13.125.42.117:3000**
 ## [**기능**](https://github.com/TokDDak/TokDDak-Server/wiki/function)
   - **여행 예산 짜기**
