@@ -19,6 +19,9 @@
     - [숙박 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripHotelCreate)
         - 안드 : make_예산 산정 완료 view에서 사용
         - iOS : make_예산 산정 완료 view에서 사용
+    - [식사 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripFoodCreate)
+        - 안드 : make_예산 산정 완료 view에서 사용
+        - iOS : make_예산 산정 완료 view에서 사용
     - [액티비티 항목 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripACtivityCreate)
         - 안드 : make_예산 산정 완료 view에서 사용
         - iOS : make_예산 산정 완료 view에서 사용
