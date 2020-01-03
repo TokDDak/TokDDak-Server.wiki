@@ -25,8 +25,18 @@
             "id": 9,
             "day": 3,
             "cost": 1000,
-            "category": "간편식",
-            "content": "맥날",
+            "category": "식당",
+            "content": "간편식",
+            "createdAt": "2020-01-02T03:58:53.000Z",
+            "updatedAt": "2020-01-02T03:58:53.000Z",
+            "TripId": 1
+        },
+        {
+            "id": 11,
+            "day": 3,
+            "cost": 100000,
+            "category": "숙소",
+            "content": "고급호텔",
             "createdAt": "2020-01-02T03:58:53.000Z",
             "updatedAt": "2020-01-02T03:58:53.000Z",
             "TripId": 1
