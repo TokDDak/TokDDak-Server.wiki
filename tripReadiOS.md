@@ -46,11 +46,9 @@
 ##### FAIL 1 : 파라미터 값이 들어오지 않았을 경우
 ```
 {
-    "json": {
-        "status": 404,
-        "message": "필요한 값이 없습니다",
-        "success": false
-    }
+    "status": 404,
+    "message": "필요한 값이 없습니다",
+    "success": false
 }
 ```
 
