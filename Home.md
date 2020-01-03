@@ -62,13 +62,6 @@
   - **교통 이미지 정보 가져오기**
     - [교통 이미지 정보 가져오기](https://github.com/TokDDak/TokDDak-Server/wiki/transportImg)
 
-  - **HOME**
-
-  - **My Page**
-    - [여행 후보 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/preTripRead)
-    - [지난 여행 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/trippedRead)
-    - [여행 중인 정보 보기](https://github.com/TokDDak/TokDDak-Server/wiki/tripListRead)
-
 ## 기타
 ### [**CRUD**](https://github.com/TokDDak/TokDDak-Server/wiki/categoryCRUD)
   - **City**
