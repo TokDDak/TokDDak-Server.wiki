@@ -9,7 +9,12 @@
 | 메소드 | 파라미터 | 설명 |
 |:-------|:----------|:-----|
 |Content-Type|application/json| |
+
+### Parameters
+| 이름 | type | 설명 |
+|:-------|:-------|:-----------------|
 |id|INTEGER|Trip table의 PK|
+
 ### Request-Body
 | 이름 | type | 설명 |
 |:-------|:-------|:-----------------|
