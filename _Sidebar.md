@@ -22,6 +22,11 @@
     - [일정 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleCreate)
     - [여행의 일차별 모든 일정 보기](https://github.com/TokDDak/TokDDak-Server/wiki/scheduleReadByDay)
 
+    - [여행별 액티비티 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripActivityRead)
+    - [여행별 식사 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripFoodRead)
+    - [여행별 숙박 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripHotelRead)
+    - [여행별 간식 및 주류 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripSnackRead)
+
   - **지출입력**
     - [지출내역 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineRead)
     - [지출내역 추가하기](https://github.com/TokDDak/TokDDak-Server/wiki/timelineCreate)
