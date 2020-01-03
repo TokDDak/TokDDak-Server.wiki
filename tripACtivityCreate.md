@@ -22,6 +22,7 @@
 |array|list|숙소의 카테고리와 비용을 가지는 객체들의 배열|
 ```
 (예시)
+{
 "array": [
     {
         "name" : "액티비티1 이름(STRING)",
@@ -32,6 +33,7 @@
         "cost" : "액티비티2 금액(INTEGER)",
     },
 ]
+}
 ```
 ### Response - body
 ##### SUCCESS
