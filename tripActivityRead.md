@@ -1,4 +1,4 @@
-# 여행별 모든 일정 보기
+# 여행별 액티비티 조회하기
 ***
 
 ## [GET] ~/tripActivity/:TripId
