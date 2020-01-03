@@ -55,11 +55,14 @@
     "success": false
     
 }
+```
 ##### FAIL 3 : 서버 내부 오류
 ```
 {
 
     "status": 500,
+    "message": "여행 예산 짜기 실패",
     "success": false
     
 }
+```
