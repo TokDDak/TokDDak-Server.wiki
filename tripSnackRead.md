@@ -1,4 +1,4 @@
-# 여행별 액티비티 조회하기
+# 여행별 간식 및 주류 조회하기
 ***
 
 ## [GET] ~/tripSnack/:TripId
@@ -22,32 +22,14 @@
     "message": "여행 중 먹을 간식들을 조회했습니다.",
     "data": [
         {
-            "id": 1,
-            "grade": "카페",
-            "cost": 10000,
-            "count": 2,
-            "TripId": 1
-        },
-        {
-            "id": 2,
             "grade": "디저트",
-            "cost": 21000,
-            "count": 1,
-            "TripId": 1
+            "count": "3",
+            "cost": 21000
         },
         {
-            "id": 4,
             "grade": "카페",
-            "cost": 10000,
-            "count": 3,
-            "TripId": 1
-        },
-        {
-            "id": 5,
-            "grade": "디저트",
-            "cost": 21000,
-            "count": 2,
-            "TripId": 1
+            "count": "5",
+            "cost": 10000
         }
     ],
     "success": true
