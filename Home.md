@@ -34,6 +34,11 @@
     - [식사 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianFoodRead)
         - 안드 : make_식사 view에서 사용
         - iOS : make_식사 view에서 사용
+    - [여행별 액티비티 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripActicityRead)
+    - [여행별 식사 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripFoodRead)
+    - [여행별 숙박 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripHotelRead)
+    - [여행별 간식 및 주류 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/tripSnackRead)
+
     - [숙박 평균값 조회하기](https://github.com/TokDDak/TokDDak-Server/wiki/medianHotelRead)
         - 안드 : make_숙박 view에서 사용
     - [숙박 평균값 조회하기 - iOS](https://github.com/TokDDak/TokDDak-Server/wiki/medianHotelReadiOS)
