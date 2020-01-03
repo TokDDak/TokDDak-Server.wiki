@@ -22,54 +22,6 @@
     "message": "여행 중 즐길 액티비티들을 조회했습니다.",
     "data": [
         {
-            "id": 7,
-            "name": "액티비티1",
-            "cost": 20,
-            "TripId": 1
-        },
-        {
-            "id": 8,
-            "name": "액티비티2",
-            "cost": 40,
-            "TripId": 1
-        },
-        {
-            "id": 9,
-            "name": "액티비티1",
-            "cost": 20,
-            "TripId": 1
-        },
-        {
-            "id": 10,
-            "name": "액티비티2",
-            "cost": 40,
-            "TripId": 1
-        },
-        {
-            "id": 11,
-            "name": "액티비티1",
-            "cost": 20,
-            "TripId": 1
-        },
-        {
-            "id": 12,
-            "name": "액티비티2",
-            "cost": 40,
-            "TripId": 1
-        },
-        {
-            "id": 13,
-            "name": "액티비티1 이름(STRING)",
-            "cost": 1,
-            "TripId": 1
-        },
-        {
-            "id": 14,
-            "name": "액티비티2 이름(STRING)",
-            "cost": 1,
-            "TripId": 1
-        },
-        {
             "id": 15,
             "name": "디즈니랜드 1Day 2Park",
             "cost": 92000,
@@ -96,7 +48,6 @@
     ],
     "success": true
 }
-
 ```
 ##### FAIL 1 : TripId에 해당하는 액티비티가 없을 경우
 ```
